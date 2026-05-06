@@ -1,0 +1,35 @@
+# Local-only working files — never committed to the public repo
+notes/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Logs
+*.log
+
+# Environment / secrets (defensive — this repo doesn't use them, but never commit them if they ever appear)
+.env
+.env.local
+.env.*.local
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*.orig
