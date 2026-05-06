@@ -144,7 +144,7 @@ If this protocol resonates, the journal goes deeper on adjacent topics: how to s
 
 - **Journal**: [askarione.com/journal](https://askarione.com/journal)
 - **AI Project Starter Kit** (the production-grade scaffolding referenced in the journal): [askarione.com/kit](https://askarione.com/kit)
-- **YouTube**: [@askarione](https://youtube.com/@askarione)
+- **YouTube**: [@askarionehq](https://youtube.com/@askarionehq)
 - **Contact**: admin@askarione.com
 
 Built reactively in response to a seven-day cascade. Released publicly because the next person hitting the same wall shouldn't have to rebuild it from scratch.
