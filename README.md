@@ -128,7 +128,15 @@ The protocol was extracted from a real production project where the absence of s
 
 The protocol is not theoretical. It was built reactively, after the cost had already been paid, to make sure the same shape of failure never compounds again.
 
-If you're a developer and parts of this protocol are wrong or incomplete, open an issue. The bridge gets sharper when more minds bridge it.
+## Contributing
+
+The Third Agent is a living protocol, not a finished framework. It will be wrong in places. It will be incomplete. If you have a counter-example, a war story from your own setup, or a clarification that would make this clearer, the door is open:
+
+- **Open a [Discussion](https://github.com/Askarione/third-agent/discussions)** for conceptual conversation — counter-examples, extensions to other stacks, questions about the framing.
+- **Open an [Issue](https://github.com/Askarione/third-agent/issues)** if you've spotted something concretely wrong or unclear in the protocol document itself.
+- **Open a Pull Request** if you want to propose a specific change to the text.
+
+Replies may not be immediate, but they will come.
 
 ## License
 
@@ -138,7 +146,7 @@ MIT. See [LICENSE](./LICENSE).
 
 ## About
 
-The Third Agent was created by **David Askaripour** (publicly: Dave Maté), the operator behind [Askarione](https://askarione.com) — an ongoing journal about AI orchestration, written by someone building real products with AI rather than writing about other people building them.
+The Third Agent was created by **David Askaripour** (publicly: Dave Mate), the operator behind [Askarione](https://askarione.com) — an ongoing journal about AI orchestration, written by someone building real products with AI rather than writing about other people building them.
 
 If this protocol resonates, the journal goes deeper on adjacent topics: how to structure projects so AI can actually reason about them, how to delegate to Claude Code without losing the thread, how to build internal infrastructure before building products to sell. Episodes drop every two weeks.
 
